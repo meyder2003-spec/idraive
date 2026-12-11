@@ -1,0 +1,6 @@
+{
+  "name": "InDrive Mototaxi - Ruta con IA",
+  "description": "MVP accesible de movilidad urbana en mototaxi para Piura, Perú, con rutas inteligentes por IA, tarifa fija, conductor verificado y asistencia inclusiva WCAG 2.1 AA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
